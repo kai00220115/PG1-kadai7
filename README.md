@@ -34,25 +34,25 @@ Pythonの標準ライブラリのみで動作する家計簿・お小遣い帳�
 ## スクリーンショット
 
 ### 1. 起動時のメニュー画面
-![メニュー画面](images/01_menu.png)
+![メニュー画面](images01_menu.png)
 
 ### 2. 収支の新規登録画面
-![収支の新規登録](images/02_add.png)
+![収支の新規登録](images02_add.png)
 
 ### 3. 日付・数値の入力チェック（エラー処理）
-![入力チェック](images/03_validation.png)
+![入力チェック](images03_validation.png)
 
 ### 4. 登録データの一覧表示画面
-![一覧表示](images/04_list.png)
+![一覧表示](images04_list.png)
 
 ### 5. 集計結果の表示画面
-![集計結果](images/05_summary.png)
+![集計結果](images05_summary.png)
 
 ### 6. データの削除
-![削除画面](images/06_delete.png)
+![削除画面](images06_delete.png)
 
 ### 7. データの検索
-![削除画面](images/07_kensaku.png)
+![削除画面](images07_kensaku.png)
 
 ## 生成AIの活用状況
 本アプリの開発で生成AIを7割程度使用した．まず企画の段階でどんなものを作ることができるか一覧で出させた．そして大まかなコードを書いてもらい
